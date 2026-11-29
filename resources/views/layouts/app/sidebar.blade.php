@@ -348,7 +348,7 @@
                     </span>
                     <span class="min-w-0 flex-1 text-left">
                         <span class="block text-[10px] uppercase tracking-widest text-emerald-700 font-semibold leading-tight">{{ __('Need help?') }}</span>
-                        <span class="block text-sm font-semibold text-emerald-900 leading-tight">{{ __('Message the founder') }}</span>
+                        <span class="block text-sm font-semibold text-emerald-900 leading-tight">{{ __('Contact support') }}</span>
                     </span>
                 </a>
             </div>
