@@ -42,12 +42,12 @@
 ## TIER 2: HIGH-INTENT (Batch 52 — English, write after Batch 50 ranks)
 
 **WhatsApp & Multi-Channel:**
-- [ ] Connect WhatsApp in 30 seconds (no approval process)
-- [ ] Connect Facebook, Instagram, and WhatsApp all in one place
-- [ ] Reply to every WhatsApp message in under 30 seconds — automatically
-- [ ] Never lose a customer who messages after hours
-- [ ] One inbox for WhatsApp, Instagram, Facebook, Telegram, and Email
-- [ ] Turn Instagram DMs into confirmed orders (automatically)
+- [x] Connect WhatsApp in 30 seconds (no approval process)
+- [x] Connect Facebook, Instagram, and WhatsApp all in one place
+- [x] Reply to every WhatsApp message in under 30 seconds — automatically
+- [x] Never lose a customer who messages after hours
+- [x] One inbox for WhatsApp, Instagram, Facebook, Telegram, and Email
+- [x] Turn Instagram DMs into confirmed orders (automatically)
 
 **Team & Scale:**
 - [ ] Scale your support team without hiring
