@@ -39,9 +39,8 @@
 
 ---
 
-## TIER 2: HIGH-INTENT (Batch 52 — English, write after Batch 50 ranks)
+## BATCH 52 — English WhatsApp & Multi-Channel ✅ PUBLISHED
 
-**WhatsApp & Multi-Channel:**
 - [x] Connect WhatsApp in 30 seconds (no approval process)
 - [x] Connect Facebook, Instagram, and WhatsApp all in one place
 - [x] Reply to every WhatsApp message in under 30 seconds — automatically
@@ -80,15 +79,15 @@
 
 ---
 
-## TIER 2: HIGH-INTENT (Batch 53 — Arabic, write after Batch 51 ranks)
+## BATCH 53 — Arabic WhatsApp & Multi-Channel ✅ PUBLISHED
 
 **واتساب ومتعدد القنوات:**
-- [ ] وصّل واتساب خلال 30 ثانية (بدون إجراءات)
-- [ ] وصّل فيسبوك وإنستغرام وواتساب في مكان واحد
-- [ ] رد على كل رسائل واتساب في أقل من 30 ثانية — تلقائياً
-- [ ] لا تخسر أي عميل يراسلك بعد ساعات العمل
-- [ ] صندوق وارد واحد لواتساب وإنستغرام وفيسبوك وتيليجرام والإيميل
-- [ ] حوّل رسائل إنستغرام الخاصة لطلبات مؤكدة تلقائياً
+- [x] وصّل واتساب خلال 30 ثانية (بدون إجراءات)
+- [x] وصّل فيسبوك وإنستغرام وواتساب في مكان واحد
+- [x] رد على كل رسائل واتساب في أقل من 30 ثانية — تلقائياً
+- [x] لا تخسر أي عميل يراسلك بعد ساعات العمل
+- [x] صندوق وارد واحد لواتساب وإنستغرام وفيسبوك وتيليجرام والإيميل
+- [x] حوّل رسائل إنستغرام الخاصة لطلبات مؤكدة تلقائياً
 
 **الفريق والتوسع:**
 - [ ] وسّع فريق دعمك بدون توظيف
