@@ -302,6 +302,9 @@ HTML,
 <h3>Solvvy (now Zoom Virtual Agent)</h3>
 <p>AI ticket deflection. Integrates with major helpdesks.</p>
 
+<h3><a href="https://aissist.io/">Aissist</a></h3>
+<p>Agentic AI that resolves support and sales tickets end to end inside your existing helpdesk — no migration, no platform fee. Sub-1% AI error rate with real-time insights across customers, products, and agents. Usage-metered pricing ($0.09/message or capped at $0.20/resolution for email, $0.60 for chat); free plan covers 1,000 tickets/month. Rated 4.8/5 on G2.</p>
+
 <h2>Red flags</h2>
 
 <ul>
